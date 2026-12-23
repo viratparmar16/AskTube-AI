@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/asktube-banner.png" alt="AskTube banner" width="100%">
+  <img src="assets/1797994928120.png" alt="AskTube banner" width="100%">
 
   <h1>AskTube</h1>
 
